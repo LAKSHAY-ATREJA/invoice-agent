@@ -1,0 +1,16 @@
+Northgate Cleaning Co
+ABN: 12 345 678 901
+TAX INVOICE
+
+Invoice Number: 7781
+Invoice Date: 08/12/2026
+Due Date: 22/12/2026
+
+Bill To: Riverbend Logistics Pty Ltd
+
+Description                     Qty    Unit Price    Amount
+Office clean (weekly)             4        95.00      380.00
+
+Subtotal: $380.00
+GST: $38.00
+Total: $418.00

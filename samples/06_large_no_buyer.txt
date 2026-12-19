@@ -1,0 +1,15 @@
+Ironbark Electrical Contracting
+ABN: 78 246 813 579
+TAX INVOICE
+
+Invoice Number: IEC-5512
+Invoice Date: 11/12/2026
+Due Date: 25/12/2026
+
+Description                     Qty    Unit Price    Amount
+Switchboard upgrade               1      2400.00     2400.00
+Safety inspection and report      1       350.00      350.00
+
+Subtotal: $2,750.00
+GST: $275.00
+Total: $3,025.00

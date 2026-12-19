@@ -1,0 +1,18 @@
+Greenleaf Catering
+ABN: 62 555 000 111
+TAX INVOICE
+
+Invoice Number: GC-1093
+Invoice Date: 10/12/2026
+Due Date: 24/12/2026
+
+Bill To: Riverbend Logistics Pty Ltd
+
+Description                     Qty    Unit Price    Amount
+Fresh fruit platter               2        45.00       90.00  GST-free
+Catered lunch (per head)         20        18.50      370.00
+Bottled water (case)              3        12.00       36.00
+
+Subtotal: $496.00
+GST: $40.60
+Total: $536.60

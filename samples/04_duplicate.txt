@@ -1,0 +1,19 @@
+Harbourline Office Supplies Pty Ltd
+ABN: 18 123 456 789
+TAX INVOICE
+
+Invoice Number: INV 42
+Invoice Date: 02/12/2026
+Due Date: 30/12/2026
+
+Bill To: Riverbend Logistics Pty Ltd
+ABN: 51 824 753 556
+
+Description                     Qty    Unit Price    Amount
+A4 copy paper (box of 5)          4        42.50      170.00
+Whiteboard markers (pack)         6         8.75       52.50
+Ergonomic desk chair              1       389.00      389.00
+
+Subtotal: $611.50
+GST: $61.15
+Total: $672.65

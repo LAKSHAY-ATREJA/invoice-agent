@@ -1,0 +1,17 @@
+Kestrel IT Services
+ABN: 80 987 654 321
+TAX INVOICE
+
+Invoice No: KIT-2210
+Invoice Date: 05/12/2026
+Due Date: 19/12/2026
+
+Bill To: Riverbend Logistics Pty Ltd
+
+Description                     Qty    Unit Price    Amount
+Laptop setup and imaging          3       120.00      360.00
+On-site support (hours)           2       150.00      300.00
+
+Subtotal: $660.00
+GST: $72.60
+Total: $732.60
